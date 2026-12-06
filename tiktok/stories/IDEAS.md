@@ -1,0 +1,41 @@
+# Idées d'histoires vraies (business / réussite, sans crypto)
+
+Cocher quand utilisée. Garder uniquement des faits largement documentés.
+
+- [x] Jan Koum — WhatsApp : bons alimentaires → rachat 19 milliards $, contrat signé devant l'ancien bureau d'aide sociale (2014)
+- [x] Colonel Sanders — KFC : se lance dans la franchise après 60 ans quand une autoroute fait fermer son restaurant ; revend KFC en 1964 pour 2 millions $
+- [x] Ray Kroc — McDonald's : vendeur de machines à milkshakes à 52 ans (1954), rachète les frères McDonald en 1961 pour 2,7 millions $
+- [x] Howard Schultz — Starbucks : grandit dans un logement social à Brooklyn, rachète Starbucks en 1987 pour 3,8 millions $
+- [x] Sara Blakely — Spanx : vendait des fax en porte-à-porte, démarre avec 5 000 $ d'économies, plus jeune milliardaire self-made selon Forbes (2012)
+- [x] Phil Knight — Nike : vend des chaussures depuis le coffre de sa voiture, logo payé 35 $ à une étudiante (1971)
+- [x] Airbnb — Brian Chesky & Joe Gebbia : louent des matelas gonflables (2007), vendent des boîtes de céréales « Obama O's » pour financer la boîte (2008)
+- [x] Amancio Ortega — Zara : fils de cheminot, coursier dans une chemiserie à 14 ans, fonde Zara (1975)
+- [ ] Apple — Jobs & Wozniak : démarrent dans un garage en 1976, Jobs vend son van VW, Wozniak sa calculatrice
+- [ ] Amazon — Jeff Bezos : quitte un job à Wall Street, démarre en 1994 dans un garage en vendant des livres
+- [x] IKEA — Ingvar Kamprad : vend des allumettes enfant, fonde IKEA à 17 ans (1943)
+- [ ] Oprah Winfrey : enfance pauvre dans le Mississippi, devient la première femme noire milliardaire (Forbes)
+- [x] Lego — Ole Kirk Christiansen : menuisier ruiné par la crise, fabrique des jouets en bois, puis les briques
+- [x] Ferrari vs Lamborghini : Ferruccio Lamborghini, fabricant de tracteurs, crée sa marque après une dispute avec Enzo Ferrari (1963)
+- [x] Red Bull — Dietrich Mateschitz : découvre la boisson Krating Daeng en Thaïlande (1982), lance Red Bull en Autriche (1987)
+- [x] Jack Ma — Alibaba : refusé à de nombreux emplois (dont KFC, selon lui), fonde Alibaba en 1999 dans son appartement
+- [x] Walt Disney : son premier studio (Laugh-O-Gram) fait faillite en 1923, puis Mickey naît en 1928
+- [x] Henry Ford : ses premières entreprises échouent avant Ford Motor Company (1903) et la Ford T
+- [x] Coco Chanel : grandit dans un orphelinat, ouvre sa première boutique de chapeaux, devient une icône
+- [x] Richard Branson — Virgin : dyslexique, quitte l'école à 16 ans, lance un magazine étudiant puis Virgin Records
+- [x] Arnold Schwarzenegger : devient millionnaire dans l'immobilier (et la maçonnerie) avant Hollywood
+- [x] Rolex — Hans Wilsdorf : fonde son entreprise de montres à Londres à 24 ans (1905)
+- [ ] J.K. Rowling : mère seule au chômage, Harry Potter refusé par 12 éditeurs avant d'être publié
+- [x] Michael Dell : vend des ordinateurs depuis sa chambre d'étudiant (1984) avec 1 000 $
+- [x] Instagram — Kevin Systrom : appli rachetée 1 milliard $ par Facebook en 2012 avec seulement 13 employés
+- [x] Mark Cuban : vend des sacs-poubelle en porte-à-porte à 12 ans (selon lui), revend Broadcast.com à Yahoo pour 5,7 milliards $ (1999)
+- [x] Soichiro Honda : son usine est détruite (bombardement puis séisme, 1945), il fonde Honda en 1948
+- [x] Ralph Lauren : commence en vendant des cravates, lance Polo en 1967
+- [x] Daymond John — FUBU : coud des bonnets chez lui, sa mère hypothèque sa maison pour l'aider
+- [x] Estée Lauder : commence en vendant les crèmes de son oncle, crée un empire de cosmétiques
+- [x] Stan Lee : crée ses plus grands héros Marvel vers 39 ans, après des années à douter
+- [ ] Rihanna — Fenty Beauty : 40 teintes de fond de teint dès le lancement (2017), devient milliardaire selon Forbes
+- [ ] Netflix — Reed Hastings : une amende de retard de location (selon lui) inspire Netflix ; Blockbuster refuse de racheter Netflix pour 50 millions $ (2000)
+- [ ] Spotify — Daniel Ek : lance Spotify en Suède pour lutter contre le piratage musical (2008)
+- [ ] Uber : née d'une soirée à Paris où les fondateurs ne trouvent pas de taxi (2008, selon les fondateurs)
+- [ ] Canva — Melanie Perkins : refusée par plus de 100 investisseurs avant de lever des fonds
+- [ ] Dyson — James Dyson : 5 127 prototypes avant son aspirateur sans sac

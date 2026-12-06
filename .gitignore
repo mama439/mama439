@@ -1,0 +1,9 @@
+tiktok/_build/
+
+tiktok/_build/
+*.mov
+tiktok/tiktok_vibe_ta_musique.mp4
+
+# daily outputs are regenerated each day
+tiktok/tiktok_montage_pro_avec_son.mp4
+tiktok/*_apercu_avec_son.mp4
