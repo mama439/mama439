@@ -7,3 +7,11 @@ tiktok/tiktok_vibe_ta_musique.mp4
 # daily outputs are regenerated each day
 tiktok/tiktok_montage_pro_avec_son.mp4
 tiktok/*_apercu_avec_son.mp4
+
+# large renders stay local (full history kept on local branch local-full-history);
+# only Nuitéo videos are pushed, because Metricool needs a public URL for them
+*.mp4
+*.wav
+*.mp3
+*.webm
+!tiktok/nuiteo/*.mp4
