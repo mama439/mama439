@@ -132,4 +132,32 @@ while fr < nfr:
         im.alpha_composite(ci.resize((cw, chh), Image.BILINEAR), (int(W / 2 - cw / 2), int(1180 - chh / 2)))
     enc.stdin.write(im.convert("RGB").tobytes())
 enc.stdin.close(); enc.wait(); dec.wait()
+# ---------- pro script sheet: VISUEL / AUDIO two columns with real timings ----------
+DESC = {"31414": "Homme qui se retourne sans arrêt dans son lit", "4046": "Chambre d'hôtel blanche, lit impeccable",
+        "31402": "Femme réveillée en sursaut la nuit", "51399": "Femme agitée qui n'arrive pas à dormir", "3111": "Chambre parentale, lumière du jour",
+        "3109": "Chambre minimaliste, deux lits", "42896": "Femme allongée sur un lit blanc moelleux", "4198": "Panoramique d'une chambre d'hôtel",
+        "48733": "Homme qui fixe le plafond, insomnie", "21817": "Porte de chambre d'hôtel qui s'ouvre", "4196": "Panoramique chambre d'hôtel de luxe",
+        "4030": "Chambre d'hôtel décorée", "33550": "Femme qui dort dans une lumière bleue tamisée", "4488": "Chambre d'hôtel moderne",
+        "50931": "Homme qui se réveille dans des draps blancs", "31407": "Femme qui s'étire le matin", "13168": "Homme au lit qui scrolle sur son téléphone",
+        "48732": "Femme endormie sur le dos", "48731": "Homme profondément endormi", "31411": "Enfant qui bouge en dormant", "31399": "Jeune femme qui se réveille",
+        "51394": "Femme insomniaque dans son lit", "42981": "Couple endormi la nuit", "24164": "Voyageur fatigué qui arrive à l'hôtel"}
+fmt = lambda v: f"{int(v // 60)}:{v % 60:04.1f}"
+role = lambda i, n: "HOOK" if i == 0 else ("INTRO / PROBLÈME" if i == 1 else ("CONCLUSION + CTA" if i == n - 1 else f"SÉQUENCE {i - 1}"))
+rows = []
+n = len(SPEC["lines"])
+for i, ((s0, e0), (say, cap, cl, hl)) in enumerate(zip(segs, SPEC["lines"])):
+    vis = " / ".join(f"[{DESC.get(os.path.basename(c).split('_')[0], os.path.basename(c))}]" for c in cl)
+    if i == 0: vis += f"<br>Encadré crème en haut : « {noemo(SPEC['hook'])} »"
+    vis += f"<br>Sous-titres : « {noemo(cap)} »" + (f" (mots en terracotta : {', '.join(hl)})" if hl else "")
+    aud = say
+    for h in hl: aud = re.sub(rf"\b({re.escape(h)})\b", r"**\1**", aud, count=1)
+    aud += " (pause courte)" if i < n - 1 else " (pause, fin en boucle)"
+    trans = "Cut + whoosh doux" if i < n - 1 else "Fin, retour au début (boucle)"
+    rows.append(f"| {i + 1}. {role(i, n)} | {fmt(s0)} – {fmt(e0)} | {vis} | {aud} | {trans} |")
+sheet = (f"# Script — {noemo(SPEC['hook'])}\n\n**Format :** TikTok 9:16 · **Durée :** {TOTAL:.0f} s · **Audience :** 30-65 ans, surtout avec surmatelas  \n"
+         "**Ton :** calme, « chambre d'hôtel », éducatif · **Objectif :** informer et créer la communauté avant la boutique (aucune vente)  \n"
+         "**Rythme :** voix posée ×1.08, coupe toutes les 2-3 s, sous-titres 2-3 mots qui « pop », **gras** = emphase\n\n"
+         "| Séquence | Timing | VISUEL | AUDIO | Transition |\n|---|---|---|---|---|\n" + "\n".join(rows) +
+         f"\n\n**Description TikTok :**\n\n{SPEC.get('desc', '')}\n")
+open(OUT.replace(".mp4", "_script.md"), "w", encoding="utf-8").write(sheet)
 print("done", OUT, round(TOTAL, 1))
