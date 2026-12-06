@@ -15,3 +15,4 @@ tiktok/*_apercu_avec_son.mp4
 *.mp3
 *.webm
 !tiktok/nuiteo/*.mp4
+tiktok/nuiteo/viral/*.log
