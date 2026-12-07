@@ -16,3 +16,5 @@ tiktok/*_apercu_avec_son.mp4
 *.webm
 !tiktok/nuiteo/*.mp4
 tiktok/nuiteo/viral/*.log
+__pycache__/
+*.pyc
