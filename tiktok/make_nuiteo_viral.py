@@ -71,7 +71,11 @@ subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-f", "concat", "-safe", "
 # ---------- captions: 2-3 word chunks timed by character length ----------
 chunks = []   # (t0, t1, words, highlights)
 for (s, e), (_, cap, _, hl) in zip(segs, SPEC["lines"]):
-    words = noemo(cap).split(); groups, cur = [], []
+    words = []
+    for wd in noemo(cap).split():
+        if words and all(ch in ".?!:;,…»" for ch in wd): words[-1] += "\u00a0" + wd   # keep French " ?" with its word
+        else: words.append(wd)
+    groups, cur = [], []
     for wd in words:
         cur.append(wd)
         if len(cur) == 3 or len(" ".join(cur)) >= 14 or wd[-1] in ".?!:,…": groups.append(cur); cur = []
