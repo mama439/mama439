@@ -144,7 +144,7 @@ DESC = {"31414": "Homme qui se retourne sans arrêt dans son lit", "4046": "Cham
         "4030": "Chambre d'hôtel décorée", "33550": "Femme qui dort dans une lumière bleue tamisée", "4488": "Chambre d'hôtel moderne",
         "50931": "Homme qui se réveille dans des draps blancs", "31407": "Femme qui s'étire le matin", "13168": "Homme au lit qui scrolle sur son téléphone",
         "48732": "Femme endormie sur le dos", "48731": "Homme profondément endormi", "31411": "Enfant qui bouge en dormant", "31399": "Jeune femme qui se réveille",
-        "51394": "Femme insomniaque dans son lit", "42981": "Couple endormi la nuit", "24164": "Voyageur fatigué qui arrive à l'hôtel"}
+        "51394": "Femme insomniaque dans son lit", "42981": "Couple endormi la nuit", "24164": "Voyageur fatigué qui arrive à l'hôtel", "31406": "Femme sur son téléphone au lit", "31413": "Homme au lit sur son téléphone", "28899": "Femme qui éteint son réveil", "3112": "Intérieur de chambre", "33743": "Homme qui baille", "4029": "Chambre avec terrasse, fenêtre ouverte", "4019": "Chambre d'hôtel avec petit-déjeuner au lit", "31412": "Garçon qui pose son téléphone pour dormir", "43391": "Café du matin", "31607": "Soleil qui se lève sur la ville", "25377": "Thé chaud le matin"}
 fmt = lambda v: f"{int(v // 60)}:{v % 60:04.1f}"
 role = lambda i, n: "HOOK" if i == 0 else ("INTRO / PROBLÈME" if i == 1 else ("CONCLUSION + CTA" if i == n - 1 else f"SÉQUENCE {i - 1}"))
 rows = []
