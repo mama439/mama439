@@ -33,7 +33,7 @@ mix += sum(np.sin(2 * np.pi * f * x) for f in (130.8, 164.8, 196, 261.6)) * 0.01
 # cut points: each line's duration split evenly over its clips
 cuts = []
 for (s, e), line in zip(segs, SPEC["lines"]):
-    n = len(line[2]); st = s if not cuts else cuts[-1][1]
+    n = len(line[2]); st = s if not cuts else cuts[-1][2]
     end = e + 0.12 if line is not SPEC["lines"][-1] else TOTAL
     for k in range(n): cuts.append((line[2][k], st + (end - st) * k / n, st + (end - st) * (k + 1) / n))
 rng = np.random.default_rng(7)
