@@ -4,7 +4,9 @@ edit (so the same TikTok sound lines up), dark cinematic grade, small letter-spa
 import json, os, subprocess, sys
 
 HERE = os.path.dirname(os.path.abspath(__file__)); B = os.path.join(HERE, "_build")
-MIX = json.load(open(os.path.join(B, "mixkit", "order.json")))
+import glob
+ORDER = os.path.join(B, "mixkit", "order.json")
+MIX = json.load(open(ORDER)) if os.path.exists(ORDER) else None   # old curated index (lost on container reset)
 SP = lambda n: os.path.join(B, "mixkit", "spread", n)
 OUT = sys.argv[1] if len(sys.argv) > 1 else os.path.join(HERE, "tiktok_plan_a_no_plan_b.mp4")
 WORK = os.path.join(B, "planb"); os.makedirs(WORK, exist_ok=True)
@@ -12,11 +14,18 @@ FPS = 30; LEN = 14.0
 CUTS = [0.0, 1.745, 2.675, 3.54, 4.503, 5.533, 6.463, 7.328, 8.192, 9.188, 10.153, 11.083, 12.047, 13.0, LEN]
 FLIP = 8.192   # 'PLAN A :' -> 'NO PLAN B'
 # (source, start fraction, slow-mo factor, horizontal offset)
-SHOTS = [(MIX[2], 0.25, 1.3, 0), (MIX[93], 0.4, 1.4, 0), (MIX[41], 0.5, 1.3, -60), (MIX[25], 0.3, 1.4, 0),
+SHOTS = [] if MIX is None else [(MIX[2], 0.25, 1.3, 0), (MIX[93], 0.4, 1.4, 0), (MIX[41], 0.5, 1.3, -60), (MIX[25], 0.3, 1.4, 0),
          (SP("31103_bills-falling-table.mp4"), 0.3, 1.3, 0), (SP("49133_young-man-throwing-money.mp4"), 0.05, 1.2, 0),
          (MIX[29], 0.4, 1.4, 0), (MIX[44], 0.5, 1.3, 0), (MIX[3], 0.2, 1.0, 0), (MIX[33], 0.4, 1.4, 0),
          (MIX[91], 0.5, 1.4, 0), (MIX[26], 0.4, 1.3, 0), (MIX[89], 0.4, 1.4, 0), (MIX[1], 0.4, 1.2, 0)]
-if os.environ.get("SEED"):   # daily mode: fresh random selection from a curated pool of strong shots
+if os.environ.get("SEED") and MIX is None:   # daily mode on a fresh container: pool from the themed folders
+    import random
+    rnd = random.Random(int(os.environ["SEED"]))
+    G = lambda *th: sorted(f for t in th for f in glob.glob(os.path.join(B, "mixkit", t, "*.mp4")))
+    HOOKS = G("lux_cars") + [f for f in G("spread") if "throw" in f]
+    POOL = G("lux_life", "lux_night", "dubai", "spread", "lux_cars")
+    if os.environ.get("POOLSET") == "dubai": HOOKS, POOL = G("dubai")[:4], G("dubai")[4:]
+elif os.environ.get("SEED"):   # daily mode: fresh random selection from a curated pool of strong shots
     import random
     rnd = random.Random(int(os.environ["SEED"]))
     POOL = [MIX[i] for i in (0, 1, 24, 26, 27, 28, 29, 30, 31, 33, 35, 41, 43, 44, 57, 59, 61, 71, 74, 76, 79, 81, 83, 89, 91, 93, 94)]
@@ -32,8 +41,10 @@ if os.environ.get("SEED"):   # daily mode: fresh random selection from a curated
     elif DXB_GOOD:                                          # daily mix: classic luxury + Dubai lifestyle
         POOL = POOL + DXB_GOOD
         HOOKS = HOOKS + [DXB[i] for i in (19, 11, 13, 17, 21)]   # more opening shots so days don't look alike
+if os.environ.get("SEED"):
     hook = rnd.choice(HOOKS)
-    SHOTS = [(hook, 0.05 if "49133" in hook else (0.2 if hook == MIX[3] else 0.3), 1.2 if hook != MIX[3] else 1.0, 0)]
+    h3 = MIX[3] if MIX else None
+    SHOTS = [(hook, 0.05 if "49133" in hook else (0.2 if hook == h3 else 0.3), 1.2 if hook != h3 else 1.0, 0)]
     # no repeats: drop the hook and duplicate files (same clip saved under two themes) from the pool
     seen, uniq = {os.path.basename(hook)}, []
     for c in POOL:

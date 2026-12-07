@@ -34,7 +34,7 @@ Cocher quand utilisée. Garder uniquement des faits largement documentés.
 - [x] Estée Lauder : commence en vendant les crèmes de son oncle, crée un empire de cosmétiques
 - [x] Stan Lee : crée ses plus grands héros Marvel vers 39 ans, après des années à douter
 - [ ] Rihanna — Fenty Beauty : 40 teintes de fond de teint dès le lancement (2017), devient milliardaire selon Forbes
-- [ ] Netflix — Reed Hastings : une amende de retard de location (selon lui) inspire Netflix ; Blockbuster refuse de racheter Netflix pour 50 millions $ (2000)
+- [x] Netflix — Reed Hastings : une amende de retard de location (selon lui) inspire Netflix ; Blockbuster refuse de racheter Netflix pour 50 millions $ (2000)
 - [ ] Spotify — Daniel Ek : lance Spotify en Suède pour lutter contre le piratage musical (2008)
 - [ ] Uber : née d'une soirée à Paris où les fondateurs ne trouvent pas de taxi (2008, selon les fondateurs)
 - [ ] Canva — Melanie Perkins : refusée par plus de 100 investisseurs avant de lever des fonds
