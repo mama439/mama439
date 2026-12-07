@@ -73,7 +73,7 @@ chunks = []   # (t0, t1, words, highlights)
 for (s, e), (_, cap, _, hl) in zip(segs, SPEC["lines"]):
     words = []
     for wd in noemo(cap).split():
-        if words and all(ch in ".?!:;,…»" for ch in wd): words[-1] += "\u00a0" + wd   # keep French " ?" with its word
+        if words and (all(ch in ".?!:;,…»" for ch in wd) or wd.startswith("°") or wd == "%"): words[-1] += "\u00a0" + wd   # keep French " ?" with its word
         else: words.append(wd)
     groups, cur = [], []
     for wd in words:
