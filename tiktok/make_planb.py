@@ -23,7 +23,10 @@ if os.environ.get("SEED") and MIX is None:   # daily mode on a fresh container: 
     rnd = random.Random(int(os.environ["SEED"]))
     G = lambda *th: sorted(f for t in th for f in glob.glob(os.path.join(B, "mixkit", t, "*.mp4")))
     HOOKS = G("lux_cars") + [f for f in G("spread") if "throw" in f]
-    POOL = G("lux_life", "lux_night", "dubai", "spread", "lux_cars")
+    # no trading charts (no crypto look), no 'broke' / budgeting shots, no dull walks, no washed-out flares
+    BAN = {"47006", "47012", "18299", "18297", "18263", "23524", "46979", "18303", "44548", "4076", "64", "42037", "42039",
+           "40640", "40733", "40746", "40747", "41375", "34560", "18261"}
+    POOL = [f for f in G("lux_life", "lux_night", "dubai", "spread", "lux_cars") if os.path.basename(f).split("_")[0] not in BAN]
     if os.environ.get("POOLSET") == "dubai": HOOKS, POOL = G("dubai")[:4], G("dubai")[4:]
 elif os.environ.get("SEED"):   # daily mode: fresh random selection from a curated pool of strong shots
     import random
@@ -50,7 +53,7 @@ if os.environ.get("SEED"):
     for c in POOL:
         if os.path.basename(c) not in seen: seen.add(os.path.basename(c)); uniq.append(c)
     # at most one Burj Khalifa shot per video (counting the hook)
-    burj = lambda c: "burj" in os.path.basename(c).lower()
+    burj = lambda c: "burj" in os.path.basename(c).lower() or os.path.basename(c).split("_")[0] in ("30992", "20211")   # Burj visible
     picks, has_burj = [], burj(hook)
     for c in rnd.sample(uniq, len(uniq)):
         if burj(c):
