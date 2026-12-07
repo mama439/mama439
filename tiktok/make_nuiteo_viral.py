@@ -131,7 +131,7 @@ while fr < nfr:
         cw, chh = int(ci.width * sc), int(ci.height * sc)
         im.alpha_composite(ci.resize((cw, chh), Image.BILINEAR), (int(W / 2 - cw / 2), int(1180 - chh / 2)))
     enc.stdin.write(im.convert("RGB").tobytes())
-enc.stdin.close(); enc.wait(); dec.wait()
+enc.stdin.close(); enc.wait(); dec.stdout.close(); dec.kill(); dec.wait()
 # ---------- pro script sheet: VISUEL / AUDIO two columns with real timings ----------
 DESC = {"31414": "Homme qui se retourne sans arrêt dans son lit", "4046": "Chambre d'hôtel blanche, lit impeccable",
         "31402": "Femme réveillée en sursaut la nuit", "51399": "Femme agitée qui n'arrive pas à dormir", "3111": "Chambre parentale, lumière du jour",
