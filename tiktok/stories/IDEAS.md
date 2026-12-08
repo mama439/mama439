@@ -38,4 +38,4 @@ Cocher quand utilisée. Garder uniquement des faits largement documentés.
 - [ ] Spotify — Daniel Ek : lance Spotify en Suède pour lutter contre le piratage musical (2008)
 - [ ] Uber : née d'une soirée à Paris où les fondateurs ne trouvent pas de taxi (2008, selon les fondateurs)
 - [ ] Canva — Melanie Perkins : refusée par plus de 100 investisseurs avant de lever des fonds
-- [ ] Dyson — James Dyson : 5 127 prototypes avant son aspirateur sans sac
+- [x] Dyson — James Dyson : 5 127 prototypes avant son aspirateur sans sac
