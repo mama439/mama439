@@ -1,7 +1,7 @@
 # J.K. Rowling: single mother on benefits, 12 publisher rejections, Bloomsbury 1997, 500M+ books, Forbes billionaire (widely documented)
 THEME = {"accent": (210, 170, 70), "accent2": (120, 30, 40), "bg": (8, 6, 8), "glow": (50, 34, 14),
          "coin": "$", "tagline": "histoire vraie"}
-MAIN = ("jo", "joanne · autrice")
+MAIN = ("woman", "joanne · autrice")
 SECOND = None
 SCRIPT = [
     ("Elle est mère célibataire, au chômage, et vit des aides sociales.", "Elle est mère célibataire, au chômage, et vit des aides sociales.",
