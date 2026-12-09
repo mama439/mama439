@@ -24,7 +24,7 @@ Cocher quand utilisée. Garder uniquement des faits largement documentés.
 - [x] Richard Branson — Virgin : dyslexique, quitte l'école à 16 ans, lance un magazine étudiant puis Virgin Records
 - [x] Arnold Schwarzenegger : devient millionnaire dans l'immobilier (et la maçonnerie) avant Hollywood
 - [x] Rolex — Hans Wilsdorf : fonde son entreprise de montres à Londres à 24 ans (1905)
-- [ ] J.K. Rowling : mère seule au chômage, Harry Potter refusé par 12 éditeurs avant d'être publié
+- [x] J.K. Rowling : mère seule au chômage, Harry Potter refusé par 12 éditeurs avant d'être publié
 - [x] Michael Dell : vend des ordinateurs depuis sa chambre d'étudiant (1984) avec 1 000 $
 - [x] Instagram — Kevin Systrom : appli rachetée 1 milliard $ par Facebook en 2012 avec seulement 13 employés
 - [x] Mark Cuban : vend des sacs-poubelle en porte-à-porte à 12 ans (selon lui), revend Broadcast.com à Yahoo pour 5,7 milliards $ (1999)
