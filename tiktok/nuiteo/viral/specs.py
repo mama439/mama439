@@ -167,3 +167,190 @@ V["v19_reveil_nuit"] = dict(
   ("Si ça continue, parles-en à un médecin.", "Si ça continue, parles-en à un médecin.", [M+"25377_drinking-tea-on-a-cool-morning.mp4"], ["médecin"]),
   ("Toi, c'est quoi qui te réveille ? Dis-le en commentaire.", "Qu'est-ce qui te réveille, toi ? 👇", [S+"48733_man-staring-up-at-the-ceiling-struggling.mp4"], ["toi"]),
   ])
+# ---- week of 14 Dec: lean into the "hotel secrets" numbered-list angle (only video with views) ----
+_H = lambda n: Ho + {"door": "21817_opening-a-hotel-room-door.mp4", "arrive": "24164_exhausted-businessman-arriving-to-the-ho.mp4",
+    "twin": "3109_minimalist-room-with-a-couple-of-beds.mp4", "bfast": "4019_hotel-room-with-breakfast-served.mp4",
+    "terr": "4029_interior-of-a-room-with-terrace.mp4", "deco": "4030_beautifully-decorated-hotel-room.mp4",
+    "over": "4031_hotel-room-with-an-over-exposed-filter.mp4", "white": "4046_white-luxury-boutique-hotel-room.mp4",
+    "bout": "4047_boutique-hotel-room-and-terrace.mp4", "pan": "4196_luxury-hotel-room-panning-shot.mp4",
+    "small": "4197_a-look-inside-of-an-small-hotel-room.mp4", "pan2": "4198_pan-shot-of-the-interior-of-a-hotel-room.mp4",
+    "mod": "4488_hotel-room-with-modern-minimalist-style.mp4"}[n]
+_S = lambda n: S + {"wake": "31399_young-woman-waking-up-in-her-bed.mp4", "jolt": "31402_young-woman-wakes-up-quickly-and-restles.mp4",
+    "boy": "31411_sleeping-boy-moves-in-bed.mp4", "toss": "31414_man-lying-down-moving-a-lot-because-of-n.mp4",
+    "blue": "33550_woman-sleeping-in-her-bed-in-dim-blue-li.mp4", "red": "41518_redhead-woman-laying-on-the-bed.mp4",
+    "soft": "42896_young-woman-laying-on-a-white-soft-bed-s.mp4", "couple": "42981_loving-couple-sleeping-together-at-night.mp4",
+    "deep": "48731_man-deep-asleep-with-his-mouth-open.mp4", "back": "48732_woman-sleeping-on-her-back-at-night.mp4",
+    "ceil": "48733_man-staring-up-at-the-ceiling-struggling.mp4"}[n]
+_B = lambda n: B + {"master": "3111_master-bedroom-and-window.mp4", "insom": "51394_woman-with-insomnia-lying-in-her-bed-try.mp4",
+    "restless": "51399_restless-woman-with-insomnia-trying-to-s.mp4"}[n]
+_M = lambda n: M + {"stretch": "31407_woman-stretching-in-the-morning-before-s.mp4", "tea": "25377_drinking-tea-on-a-cool-morning.mp4",
+    "coffee": "43391_coffee-and-music-in-the-morning.mp4", "sun": "31607_bright-sun-rising-over-the-skyline-in-th.mp4"}[n]
+WAKE_CLEAN = Sh + "50931_a-young-man-slowly-wakes-up-on-a-clean-w.mp4"
+V["v20_draps_blancs"] = dict(
+  hook="Pourquoi les draps d'hôtel sont toujours blancs ?",
+  desc="Pourquoi les hôtels choisissent presque toujours des draps blancs 🤍 Tu savais ?\n#lithotel #draps #hotel #chambre #astucemaison #linge #pourtoi #fyp",
+  lines=[
+  ("Pourquoi les draps d'hôtel sont presque toujours blancs ?", "Pourquoi les draps d'hôtel sont toujours blancs ?", [_H("white")], ["blancs"]),
+  ("Un : le blanc supporte les lavages à haute température.", "1. Le blanc supporte les lavages très chauds.", [_H("pan")], ["chauds."]),
+  ("Deux : la moindre tache se voit tout de suite.", "2. La moindre tache se voit tout de suite.", [_H("deco")], ["tache"]),
+  ("Donc le client sait que le lit est propre.", "Le client sait que le lit est propre.", [_S("soft")], ["propre."]),
+  ("Trois : tout se mélange en machine, sans trier les couleurs.", "3. Tout se lave ensemble, sans trier.", [_H("mod")], ["ensemble,"]),
+  ("Et chez toi, un lit blanc donne tout de suite l'effet hôtel.", "Chez toi ? Effet hôtel immédiat.", [_H("twin")], ["hôtel"]),
+  ("Toi, tes draps sont de quelle couleur ? Dis-le en commentaire.", "Tes draps sont de quelle couleur ? 👇", [_M("stretch")], ["couleur"]),
+  ])
+V["v21_oreillers_hotel"] = dict(
+  hook="Pourquoi 4 oreillers sur un lit d'hôtel ?",
+  desc="4 oreillers sur un lit d'hôtel… ce n'est pas que pour la déco 🛏️\n#lithotel #oreiller #hotel #chambre #decochambre #astucemaison #pourtoi #fyp",
+  lines=[
+  ("Pourquoi il y a quatre oreillers sur un lit d'hôtel ?", "Pourquoi 4 oreillers sur un lit d'hôtel ?", [_H("door"), _H("white")], ["4", "oreillers"]),
+  ("Ce n'est pas que pour faire joli.", "Ce n'est pas que pour faire joli.", [_H("deco")], ["joli."]),
+  ("Un : tu choisis. Souvent, un ferme et un moelleux par personne.", "1. Un ferme + un moelleux par personne.", [_S("soft")], ["ferme", "moelleux"]),
+  ("Deux : tu peux t'asseoir pour lire, bien calé.", "2. Tu peux lire, bien calé.", [_H("bfast")], ["calé."]),
+  ("Trois : un lit avec du volume donne envie de s'y glisser.", "3. Le volume donne envie de s'y glisser.", [_H("pan")], ["volume"]),
+  ("Chez toi, deux oreillers par personne suffisent pour l'effet.", "Chez toi : 2 par personne suffisent.", [_S("couple")], ["2"]),
+  ("Tu dors avec combien d'oreillers ? Dis-le en commentaire.", "Tu dors avec combien d'oreillers ? 👇", [_S("wake")], ["combien"]),
+  ])
+V["v22_secret_surmatelas_hotel"] = dict(
+  hook="Le vrai secret des lits d'hôtel ?",
+  desc="Le secret des lits d'hôtel moelleux… c'est souvent ce qu'il y a SOUS le drap 🤫\n#surmatelas #lithotel #matelas #draphousse #hotel #sommeil #pourtoi #fyp",
+  lines=[
+  ("Le vrai secret des lits d'hôtel ? Ce qu'il y a sous le drap.", "Le secret des lits d'hôtel ? Sous le drap.", [_H("white")], ["Sous", "drap."]),
+  ("Beaucoup d'hôtels ajoutent un surmatelas sur le matelas.", "Beaucoup d'hôtels ajoutent un surmatelas.", [_H("pan2")], ["surmatelas."]),
+  ("C'est lui qui donne cet effet moelleux quand tu t'allonges.", "C'est lui, l'effet moelleux.", [_S("soft")], ["moelleux."]),
+  ("Mais attention : avec un surmatelas, ton lit devient plus épais.", "Mais ton lit devient plus épais.", [_B("master")], ["épais."]),
+  ("Il faut un drap housse avec un bonnet assez profond.", "Il faut un bonnet assez profond.", [_H("mod")], ["profond."]),
+  ("Sinon, les coins sautent la nuit.", "Sinon, les coins sautent la nuit.", [_S("toss")], ["sautent"]),
+  ("Tu as un surmatelas, toi ? Dis-le en commentaire.", "Tu as un surmatelas, toi ? 👇", [_S("wake")], ["surmatelas,"]),
+  ])
+V["v23_ordre_lit"] = dict(
+  hook="Dans quel ordre on fait un lit d'hôtel ?",
+  desc="L'ordre exact pour faire un lit comme une femme de chambre 🛏️ Enregistre-le\n#lithotel #fairesonlit #femmedechambre #draphousse #astucemaison #chambre #pourtoi #fyp",
+  lines=[
+  ("Dans quel ordre une femme de chambre fait un lit ?", "Dans quel ordre on fait un lit d'hôtel ?", [_H("door")], ["ordre"]),
+  ("Un : le protège-matelas, bien à plat.", "1. Le protège-matelas, bien à plat.", [_H("pan2")], ["protège-matelas,"]),
+  ("Deux : le drap housse, coin par coin, bien tendu.", "2. Le drap housse, bien tendu.", [_B("master")], ["tendu."]),
+  ("Trois : le drap plat, bordé sous le matelas.", "3. Le drap plat, bordé.", [_H("white")], ["bordé."]),
+  ("Quatre : la couette, rabattue au pied du lit.", "4. La couette, rabattue au pied.", [_H("deco")], ["couette,"]),
+  ("Cinq : les oreillers, du plus ferme au plus moelleux.", "5. Les oreillers en dernier.", [_H("pan")], ["oreillers"]),
+  ("Enregistre pour ton prochain changement de draps.", "Enregistre pour la prochaine fois 📌", [WAKE_CLEAN], ["Enregistre"]),
+  ])
+V["v24_erreurs_drap_housse"] = dict(
+  hook="4 erreurs avec ton drap housse",
+  desc="4 erreurs que presque tout le monde fait avec son drap housse 😬 Tu fais laquelle ?\n#draphousse #surmatelas #linge #astucemaison #lit #menage #pourtoi #fyp",
+  lines=[
+  ("Quatre erreurs que tout le monde fait avec son drap housse.", "4 erreurs avec ton drap housse.", [_S("toss")], ["4", "erreurs"]),
+  ("Un : choisir la taille du lit, sans regarder la hauteur du bonnet.", "1. Oublier la hauteur du bonnet.", [_B("master")], ["bonnet."]),
+  ("Deux : oublier l'épaisseur du surmatelas.", "2. Oublier le surmatelas.", [_S("soft")], ["surmatelas."]),
+  ("Trois : le sécher trop chaud. Il peut rétrécir.", "3. Le sécher trop chaud : il rétrécit.", [_H("mod")], ["rétrécit."]),
+  ("Quatre : commencer par les coins côté long. Commence par les coins en diagonale.", "4. Commence par 2 coins en diagonale.", [_H("white")], ["diagonale."]),
+  ("Ton drap tiendra beaucoup mieux toute la nuit.", "Il tiendra toute la nuit.", [_S("couple")], ["nuit."]),
+  ("Tu faisais laquelle ? Avoue en commentaire.", "Tu faisais laquelle ? Avoue 👇", [_S("wake")], ["Avoue"]),
+  ])
+V["v25_drap_plat_hotel"] = dict(
+  hook="Pourquoi un drap plat sous la couette à l'hôtel ?",
+  desc="Le drap plat sous la couette à l'hôtel : voilà pourquoi 🏨\n#lithotel #drap #couette #hotel #chambre #astucemaison #pourtoi #fyp",
+  lines=[
+  ("Pourquoi les hôtels mettent un drap plat sous la couette ?", "Pourquoi un drap plat sous la couette ?", [_H("white")], ["drap", "plat"]),
+  ("Le drap plat se change à chaque client.", "Il se change à chaque client.", [_H("pan2")], ["client."]),
+  ("La couette, elle, se lave beaucoup moins souvent.", "La couette se lave moins souvent.", [_H("deco")], ["moins"]),
+  ("Le drap fait barrière entre toi et la couette.", "Le drap fait barrière.", [_S("soft")], ["barrière."]),
+  ("En plus, c'est plus frais quand il fait chaud.", "Et c'est plus frais quand il fait chaud.", [_S("back")], ["frais"]),
+  ("Chez toi, une housse de couette fait le même travail.", "Chez toi : la housse de couette.", [_H("mod")], ["housse"]),
+  ("Team drap plat ou pas ? Dis-le en commentaire.", "Team drap plat ou pas ? 👇", [_M("stretch")], ["Team"]),
+  ])
+V["v26_lit_hotel_3_etapes"] = dict(
+  hook="Ton lit comme à l'hôtel en 3 étapes",
+  desc="Un lit d'hôtel chez toi en 3 étapes, sans rien acheter 🛏️✨ Enregistre !\n#lithotel #decochambre #fairesonlit #chambre #astucemaison #home #pourtoi #fyp",
+  lines=[
+  ("Ton lit comme à l'hôtel, en trois étapes.", "Ton lit d'hôtel en 3 étapes.", [_H("door"), _H("white")], ["3", "étapes."]),
+  ("Un : tends le drap housse. Aucun pli.", "1. Drap housse tendu. Zéro pli.", [_B("master")], ["Zéro", "pli."]),
+  ("Deux : une housse de couette blanche ou claire.", "2. Une housse blanche ou claire.", [_H("deco")], ["blanche"]),
+  ("Trois : deux oreillers par personne, bien gonflés.", "3. 2 oreillers par personne, gonflés.", [_H("pan")], ["2", "gonflés."]),
+  ("Bonus : une lampe à lumière chaude sur la table de nuit.", "Bonus : une lampe à lumière chaude.", [_H("small")], ["Bonus", "chaude."]),
+  ("Le soir, tu as l'impression de rentrer à l'hôtel.", "Le soir : comme à l'hôtel.", [_S("couple")], ["hôtel."]),
+  ("Enregistre pour ce soir.", "Enregistre pour ce soir 📌", [WAKE_CLEAN], ["Enregistre"]),
+  ])
+V["v27_details_gratuits"] = dict(
+  hook="4 détails d'hôtel à copier gratuitement",
+  desc="4 détails d'hôtel que tu peux copier ce soir, gratuitement 🏨 Lequel tu fais déjà ?\n#hotel #chambre #decochambre #astucemaison #lithotel #sommeil #pourtoi #fyp",
+  lines=[
+  ("Quatre détails d'hôtel que tu peux copier gratuitement.", "4 détails d'hôtel à copier gratuitement.", [_H("arrive"), _H("pan")], ["4", "gratuitement."]),
+  ("Un : rien sur la table de nuit, à part une lampe.", "1. Table de nuit vide, juste une lampe.", [_H("small")], ["vide,"]),
+  ("Deux : aucun vêtement sur la chaise.", "2. Aucun vêtement sur la chaise.", [_H("mod")], ["Aucun"]),
+  ("Trois : le lit fait, même si tu ne reçois personne.", "3. Le lit fait, toujours.", [_H("white")], ["toujours."]),
+  ("Quatre : les rideaux tirés une heure avant de dormir.", "4. Rideaux tirés 1 h avant de dormir.", [_S("blue")], ["Rideaux"]),
+  ("Ta chambre redevient un endroit pour dormir.", "Ta chambre redevient un endroit pour dormir.", [_S("couple")], ["dormir."]),
+  ("Lequel tu fais déjà ? Dis-le en commentaire.", "Lequel tu fais déjà ? 👇", [_M("stretch")], ["déjà"]),
+  ])
+V["v28_mousse_plume"] = dict(
+  hook="Surmatelas : mousse ou plume ?",
+  desc="Surmatelas mousse ou plume : lequel choisir ? 🤔 Team mousse ou team plume ?\n#surmatelas #matelas #lit #sommeil #chambre #astucemaison #pourtoi #fyp",
+  lines=[
+  ("Surmatelas : mousse ou plume ? Voici la différence.", "Surmatelas : mousse ou plume ?", [_S("soft")], ["mousse", "plume"]),
+  ("La mousse épouse ton corps et garde sa forme.", "Mousse : épouse ton corps.", [_B("master")], ["Mousse"]),
+  ("Elle est plus ferme, et souvent plus épaisse.", "Plus ferme, souvent plus épaisse.", [_H("mod")], ["épaisse."]),
+  ("La plume, c'est l'effet nuage. Très moelleux.", "Plume : effet nuage.", [_H("white")], ["nuage."]),
+  ("Mais il faut la secouer souvent pour garder le volume.", "Mais il faut la secouer souvent.", [_H("deco")], ["secouer"]),
+  ("Dans les deux cas, vérifie la hauteur totale pour ton drap housse.", "Vérifie la hauteur totale pour ton drap housse.", [_S("toss")], ["hauteur"]),
+  ("Team mousse ou team plume ? Dis-le en commentaire.", "Team mousse ou team plume ? 👇", [_S("wake")], ["mousse", "plume"]),
+  ])
+V["v29_drap_retrecit"] = dict(
+  hook="Pourquoi ton drap housse rétrécit ?",
+  desc="Ton drap housse ne rentre plus après quelques lavages ? Voilà pourquoi 😩\n#draphousse #linge #lessive #astucemaison #menage #lit #pourtoi #fyp",
+  lines=[
+  ("Ton drap housse ne rentre plus après quelques lavages ?", "Ton drap housse ne rentre plus ?", [_S("toss")], ["plus"]),
+  ("Le coton peut rétrécir avec la chaleur.", "Le coton peut rétrécir à la chaleur.", [_H("pan2")], ["rétrécir"]),
+  ("Surtout au sèche-linge, sur un programme très chaud.", "Surtout au sèche-linge très chaud.", [_H("mod")], ["sèche-linge"]),
+  ("Regarde l'étiquette et respecte la température.", "Respecte l'étiquette.", [_H("small")], ["étiquette."]),
+  ("Et si possible, fais-le sécher à l'air libre.", "Si possible : séchage à l'air libre.", [_M("sun")], ["air", "libre."]),
+  ("Remets-le encore un peu humide : il se tend plus facilement.", "Remets-le un peu humide : il se tend mieux.", [_H("white")], ["humide"]),
+  ("Ça t'est déjà arrivé ? Dis-le en commentaire.", "Ça t'est déjà arrivé ? 👇", [_S("wake")], ["arrivé"]),
+  ])
+V["v30_premiere_nuit"] = dict(
+  hook="Pourquoi on dort mal la 1re nuit à l'hôtel ?",
+  desc="Tu dors mal la première nuit à l'hôtel ? Tu n'es pas seul(e) 😴\n#hotel #sommeil #voyage #dormirmieux #insomnie #astuce #pourtoi #fyp",
+  lines=[
+  ("Pourquoi on dort souvent mal la première nuit à l'hôtel ?", "Pourquoi on dort mal la 1re nuit à l'hôtel ?", [_H("arrive")], ["1re", "nuit"]),
+  ("Des chercheurs l'ont observé : ça s'appelle l'effet première nuit.", "Ça s'appelle « l'effet première nuit ».", [_S("ceil")], ["effet"]),
+  ("Dans un lieu nouveau, une partie du cerveau reste plus vigilante.", "Lieu nouveau = cerveau plus vigilant.", [_B("insom")], ["vigilant."]),
+  ("Le conseil : recrée tes repères.", "Le conseil : recrée tes repères.", [_H("small")], ["repères."]),
+  ("Ton oreiller, ta routine du soir, la même heure de coucher.", "Même routine, même heure.", [_S("blue")], ["routine,"]),
+  ("Et dès la deuxième nuit, ça va souvent mieux.", "Dès la 2e nuit, souvent mieux.", [_S("couple")], ["mieux."]),
+  ("Ça t'arrive aussi ? Dis-le en commentaire.", "Ça t'arrive aussi ? 👇", [_M("coffee")], ["aussi"]),
+  ])
+V["v31_retourner_matelas"] = dict(
+  hook="Tu retournes ton matelas ? Attention",
+  desc="Retourner son matelas : bonne idée ou erreur ? Regarde avant de le faire 👀\n#matelas #surmatelas #lit #astucemaison #sommeil #chambre #pourtoi #fyp",
+  lines=[
+  ("Tu retournes ton matelas ? Attention.", "Tu retournes ton matelas ? Attention.", [_B("master")], ["Attention."]),
+  ("Beaucoup de matelas récents n'ont qu'une seule face de couchage.", "Beaucoup n'ont qu'une seule face.", [_H("pan2")], ["seule"]),
+  ("Si tu le retournes, tu dors sur le mauvais côté.", "Retourné = mauvais côté.", [_S("toss")], ["mauvais"]),
+  ("Le conseil courant : le faire pivoter tête-pieds.", "Le conseil : pivote-le tête-pieds.", [_H("white")], ["tête-pieds."]),
+  ("Environ tous les trois mois. Et vérifie la notice.", "Tous les 3 mois. Vérifie la notice.", [_H("mod")], ["3", "notice."]),
+  ("Ça évite qu'un creux se forme toujours au même endroit.", "Ça évite les creux.", [_S("soft")], ["creux."]),
+  ("Tu le fais, toi ? Dis-le en commentaire.", "Tu le fais, toi ? 👇", [_S("wake")], ["toi"]),
+  ])
+V["v32_lin"] = dict(
+  hook="Draps en lin : pourquoi c'est si cher ?",
+  desc="Les draps en lin, ça vaut vraiment le prix ? Ce qu'il faut savoir 🌾\n#draps #lin #linge #chambre #lithotel #astucemaison #pourtoi #fyp",
+  lines=[
+  ("Les draps en lin, pourquoi c'est si cher ?", "Draps en lin : pourquoi si cher ?", [_H("deco")], ["lin"]),
+  ("Le lin est une fibre très résistante.", "Une fibre très résistante.", [_H("white")], ["résistante."]),
+  ("Il respire bien : souvent plus frais en été.", "Il respire : plus frais en été.", [_S("back")], ["frais"]),
+  ("Et il devient plus doux à chaque lavage.", "Plus doux à chaque lavage.", [_S("soft")], ["doux"]),
+  ("Son seul défaut : il se froisse facilement.", "Défaut : il se froisse.", [_H("bout")], ["froisse."]),
+  ("Mais ce côté froissé, c'est justement son style.", "Mais c'est son style.", [_H("terr")], ["style."]),
+  ("Team lin ou team coton ? Dis-le en commentaire.", "Team lin ou team coton ? 👇", [_M("stretch")], ["lin", "coton"]),
+  ])
+V["v33_chaud_couette"] = dict(
+  hook="Tu as trop chaud sous la couette ?",
+  desc="Trop chaud sous la couette la nuit ? 3 causes fréquentes 🥵\n#sommeil #couette #dormirmieux #chambre #astucemaison #lit #pourtoi #fyp",
+  lines=[
+  ("Tu as souvent trop chaud sous la couette ?", "Trop chaud sous la couette ?", [_B("restless")], ["chaud"]),
+  ("Un : ta couette n'est pas adaptée à la saison.", "1. Couette pas adaptée à la saison.", [_H("deco")], ["saison."]),
+  ("Deux : des draps synthétiques qui gardent la chaleur.", "2. Draps synthétiques.", [_H("mod")], ["synthétiques."]),
+  ("Trois : une chambre trop chauffée.", "3. Chambre trop chauffée.", [_S("toss")], ["chauffée."]),
+  ("Essaie le coton ou le lin, et baisse un peu le chauffage.", "Coton ou lin + chauffage plus bas.", [_H("white")], ["Coton", "lin"]),
+  ("Beaucoup de gens dorment mieux dans une chambre plus fraîche.", "On dort souvent mieux au frais.", [_S("couple")], ["frais."]),
+  ("Tu as plutôt chaud ou froid la nuit ? Dis-le en commentaire.", "Chaud ou froid la nuit ? 👇", [_S("wake")], ["Chaud", "froid"]),
+  ])
